@@ -61,7 +61,7 @@ onBeforeUnmount(() => document.removeEventListener('click', onDocumentClick))
         <circle cx="10" cy="7" r="1" />
         <circle cx="15" cy="7" r="1" />
       </svg>
-      <span>{{ theme.name }}</span>
+      <span class="theme-menu__current">{{ theme.name }}</span>
     </button>
 
     <div
@@ -170,5 +170,32 @@ onBeforeUnmount(() => document.removeEventListener('click', onDocumentClick))
 .theme-menu__desc {
   font-size: 12px;
   color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  /* Le menu s'ancre sur l'en-tête (sticky) et en prend toute la largeur */
+  .theme-menu {
+    position: static;
+  }
+
+  .theme-menu__toggle {
+    width: 44px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .theme-menu__current {
+    display: none;
+  }
+
+  .theme-menu__panel {
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    width: auto;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+    grid-template-columns: 1fr;
+  }
 }
 </style>

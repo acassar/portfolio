@@ -103,4 +103,42 @@ import { CV_URL } from '../data/projects'
   font-weight: 600;
   box-shadow: var(--primary-shadow);
 }
+
+/* Mobile : une seule ligne compacte (logo, liens, bouton thème en icône) */
+@media (max-width: 640px) {
+  .header {
+    top: 10px;
+    width: calc(100% - 20px);
+    margin-top: 10px;
+    padding: 6px;
+    flex-wrap: nowrap;
+    gap: 6px;
+    border-radius: min(var(--header-radius), 22px);
+  }
+
+  .header__name {
+    display: none;
+  }
+
+  .header__logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .header__actions,
+  .header__nav {
+    flex-wrap: nowrap;
+    gap: 2px;
+  }
+
+  .header__link {
+    padding: 8px 8px;
+    font-size: 15px;
+  }
+
+  .header__contact {
+    padding: 8px 12px;
+    font-size: 15px;
+  }
+}
 </style>

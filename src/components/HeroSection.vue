@@ -117,5 +117,13 @@ const { theme } = useTheme()
   .hero__intro {
     font-size: 18px;
   }
+  .hero__eyebrow {
+    align-items: baseline;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+  .hero__dot {
+    transform: translateY(-1px);
+  }
 }
 </style>
