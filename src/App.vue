@@ -31,7 +31,11 @@ useTheme()
 .page {
   position: relative;
   min-height: 100vh;
+  /* « clip » coupe les halos qui dépassent sans créer de conteneur de défilement :
+     avec « hidden », l'en-tête sticky ne collait plus et passait par-dessus le contenu
+     après un clic sur une ancre. « hidden » reste en repli pour les vieux navigateurs. */
   overflow: hidden;
+  overflow: clip;
 }
 
 .page__content {
